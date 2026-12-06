@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Robezskill Mbulumbumba · Voz e espetáculo angolano</title>
+<meta name="description" content="Concertos com banda, locução e narração. Melhor Intérprete Geral, Festival da Canção de Luanda 2025.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--capa:url(img/capa-1600.jpg);--ink:#0b0916;--ink2:#14112a;--bone:#f4efe8;--mute:#b9b3c9;--violet:#8b6bff;--ember:#ff8c42;--ice:#79e3ff;--line:rgba(255,255,255,.14);--glass:rgba(255,255,255,.06);--d:'Syne','Trebuchet MS',system-ui,sans-serif;--b:'Figtree',system-ui,'Segoe UI',sans-serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--ink);color:var(--bone);font:400 1.05rem/1.6 var(--b);overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}
+:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+section{padding:6rem 0;position:relative}
+h2{font:800 clamp(2rem,5vw,3.4rem)/1.05 var(--d);letter-spacing:-.02em;margin-bottom:1.2rem}
+h3{font:600 1.25rem/1.2 var(--d)}
+p{max-width:62ch;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 1.5rem;border-radius:999px;border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(10px);font-weight:700;text-decoration:none;cursor:pointer;color:var(--bone);font-family:var(--b);font-size:1rem;transition:transform .2s,border-color .2s,background .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--ice)}
+.btn.main{background:linear-gradient(120deg,var(--ember),#ff5d8f 55%,var(--violet));border:0;color:#12091f}
+header{position:fixed;inset:0 0 auto;z-index:20;padding-top:env(safe-area-inset-top);transition:background .3s,backdrop-filter .3s}
+header.on{background:rgba(11,9,22,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+nav .logo{font:800 1.1rem var(--d);text-decoration:none;letter-spacing:-.01em;white-space:nowrap}.rt{display:flex;align-items:center;gap:.6rem}.menu{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--glass);color:var(--bone);font-size:1.3rem;cursor:pointer}
+nav ul{display:flex;gap:1.6rem;list-style:none;padding:0}
+nav ul a{text-decoration:none;color:var(--mute);font-weight:500;font-size:.95rem}nav ul a:hover{color:var(--bone)}
+.hero{min-height:100vh;min-height:100svh;display:grid;align-items:end;padding:8rem 0 4rem;background:linear-gradient(180deg,rgba(11,9,22,.25),rgba(11,9,22,.2) 40%,var(--ink) 96%),radial-gradient(60% 50% at 78% 30%,rgba(139,107,255,.35),transparent),var(--capa) center 28%/cover}
+.hero:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 4px);pointer-events:none}
+.hero h1{font:800 clamp(1.7rem,8.4vw,6.4rem)/1 var(--d);letter-spacing:-.035em;position:relative;z-index:1;max-width:100%}
+.hero h1 span{display:block;overflow:hidden;padding-bottom:.1em}.hero h1 span i{display:block;font-style:normal;animation:rise 1s cubic-bezier(.2,.8,.2,1) both}.hero h1 span:nth-child(2) i{animation-delay:.15s;background:linear-gradient(100deg,var(--ember),#ff5d8f,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes rise{from{transform:translateY(105%)}}
+.hero .lead{font-size:clamp(1.1rem,2.2vw,1.5rem);color:var(--bone);margin:1.6rem 0 2rem;max-width:34ch;position:relative;z-index:1}
+.hero .row{display:flex;gap:.8rem;flex-wrap:wrap;position:relative;z-index:1}
+.chips{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:2.4rem;position:relative;z-index:1}
+.chip{padding:.45rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.88rem;background:var(--glass);backdrop-filter:blur(8px)}
+.marq{border-block:1px solid var(--line);overflow:hidden;background:var(--ink2);padding:1rem 0}
+.marq div{display:flex;gap:3rem;width:max-content;animation:mq 26s linear infinite;font:800 1.6rem var(--d);color:transparent;-webkit-text-stroke:1px rgba(244,239,232,.5)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.about{display:grid;grid-template-columns:1fr 1.1fr;gap:4rem;align-items:center}
+.frame{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 0 0 1px var(--line),0 30px 80px -20px rgba(139,107,255,.55);transform-style:preserve-3d;transition:transform .15s}
+.frame img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:35% 50%;cursor:zoom-in}
+.about p+p{margin-top:1rem}
+.stage{background:linear-gradient(180deg,var(--ink),rgba(11,9,22,.72) 30%,rgba(11,9,22,.72) 70%,var(--ink)),url(img/palco-2000.jpg) center/cover fixed}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1.2rem;margin-top:2.4rem}
+.card{padding:1.6rem;border-radius:20px;border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(14px);display:flex;flex-direction:column;gap:.7rem;transition:border-color .25s,transform .25s}
+.card:hover{border-color:var(--violet);transform:translateY(-4px)}
+.card small{color:var(--mute)}.price{font:800 1.7rem var(--d);margin-top:auto;padding-top:.8rem}.price em{font:500 .85rem var(--b);font-style:normal;color:var(--mute);display:block}
+.card .btn{align-self:flex-start;padding:.6rem 1.1rem;font-size:.92rem}
+.sim{margin-top:2rem;border:1px solid var(--line);border-radius:26px;background:linear-gradient(160deg,rgba(139,107,255,.16),rgba(255,140,66,.07)),var(--ink2);padding:clamp(1.2rem,3vw,2.4rem);display:grid;grid-template-columns:1.2fr 1fr;gap:2rem}
+.tabs{display:flex;gap:.4rem;padding:.3rem;background:rgba(255,255,255,.06);border-radius:999px;width:max-content;margin-bottom:1.4rem}
+.tabs button{border:0;background:none;color:var(--mute);font:700 .95rem var(--b);padding:.6rem 1.3rem;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--bone);color:var(--ink)}
+.opts{display:grid;gap:.6rem}
+.opt{display:flex;align-items:center;gap:.8rem;padding:.9rem 1rem;border:1px solid var(--line);border-radius:14px;cursor:pointer;transition:border-color .2s,background .2s}
+.opt:has(input:checked){border-color:var(--ice);background:rgba(121,227,255,.08)}
+.opt input{accent-color:var(--ice)}.opt b{font-weight:700}.opt span{color:var(--mute);font-size:.9rem;margin-left:auto}
+.ctl{margin-top:1.2rem;display:grid;gap:.9rem}.ctl label{display:flex;justify-content:space-between;gap:1rem;font-weight:500}
+input[type=range]{width:100%;accent-color:var(--ember)}
+.out{border-radius:20px;background:rgba(0,0,0,.35);border:1px solid var(--line);padding:1.6rem;display:flex;flex-direction:column;gap:.6rem;justify-content:center}
+.out .tot{font:800 clamp(2rem,4vw,3rem)/1 var(--d);background:linear-gradient(100deg,var(--ice),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.out small{color:var(--mute)}
+.proof{display:grid;grid-template-columns:1fr 1.1fr;gap:3.5rem;align-items:center}
+.proof .frame img{aspect-ratio:1;object-position:center}
+.tl{display:flex;gap:1rem;overflow-x:auto;padding:1.4rem 0 1rem;margin-top:3rem;scroll-snap-type:x proximity;border-top:1px solid var(--line)}
+.tl li{list-style:none;flex:0 0 min(230px,70vw);scroll-snap-align:start;padding:1rem 1.1rem;border-left:2px solid var(--violet);background:var(--glass);border-radius:0 14px 14px 0}
+.tl b{font:800 1.4rem var(--d);display:block}.tl span{color:var(--mute);font-size:.95rem}.tl li:last-child{border-color:var(--ember)}
+.vid{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:16/9;background:#000 var(--capa) center/cover;box-shadow:0 0 0 1px var(--line),0 40px 90px -30px rgba(255,140,66,.5)}
+.vid button{position:absolute;inset:0;width:100%;border:0;background:linear-gradient(180deg,transparent 40%,rgba(11,9,22,.8));color:var(--bone);cursor:pointer;display:grid;place-items:center;font:700 1rem var(--b)}
+.vid button i{width:92px;height:92px;border-radius:50%;background:linear-gradient(120deg,var(--ember),var(--violet));display:grid;place-items:center;font-style:normal;font-size:2rem;color:#12091f;transition:transform .2s}
+.vid button:hover i{transform:scale(1.08)}.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.links{display:flex;gap:.7rem;flex-wrap:wrap;margin:2rem 0}
+.vl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.8rem}
+.vl a{padding:1rem 1.2rem;border:1px solid var(--line);border-radius:14px;text-decoration:none;background:var(--glass);transition:border-color .2s}.vl a:hover{border-color:var(--ember)}.vl small{display:block;color:var(--mute)}
+.cta{text-align:center;background:radial-gradient(60% 80% at 50% 100%,rgba(139,107,255,.4),transparent)}
+.cta p{margin:0 auto 2rem}.cta .row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mute);font-size:.9rem;text-align:center}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(5,4,12,.92);display:none;place-items:center;padding:1.5rem;cursor:zoom-out}.lb.on{display:grid}.lb img{max-height:90vh;border-radius:14px}
+.gl{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.6rem 0}.gl button{border:1px solid var(--line);background:var(--glass);color:var(--bone);font:700 .95rem var(--b);padding:.6rem 1.2rem;border-radius:999px;cursor:pointer;min-height:44px}.gl button[aria-pressed=true]{background:var(--bone);color:var(--ink)}
+.gal{columns:3;column-gap:1rem}.gal figure{break-inside:avoid;margin:0 0 1rem;border-radius:16px;overflow:hidden;position:relative;background:var(--ink2);box-shadow:0 0 0 1px var(--line)}.gal img{width:100%;height:auto;cursor:zoom-in;transition:transform .5s,filter .3s}.gal figure:hover img{transform:scale(1.05)}.gal figure[hidden]{display:none}
+.lb{touch-action:pan-y}.lb button{position:absolute;border:1px solid var(--line);background:rgba(20,17,42,.8);color:var(--bone);width:52px;height:52px;border-radius:50%;font-size:1.4rem;cursor:pointer}.lb .pv{left:1rem;top:50%}.lb .nx{right:1rem;top:50%}.lb .cl{right:1rem;top:calc(1rem + env(safe-area-inset-top))}.lb .ct{position:absolute;bottom:1.2rem;left:0;right:0;text-align:center;color:var(--mute);font-size:.9rem}
+@media(max-width:1024px){.wrap{width:min(1180px,100% - 3rem)}.about,.proof{gap:2.4rem}.gal{columns:2}}
+@media(max-width:860px){.menu{display:inline-grid;place-items:center}nav ul{display:flex;flex-direction:column;position:fixed;inset:calc(68px + env(safe-area-inset-top)) 0 auto;background:rgba(11,9,22,.97);padding:1rem 1.5rem 1.5rem;gap:0;transform:translateY(-130%);transition:transform .3s;border-bottom:1px solid var(--line)}nav.open ul{transform:none}nav ul a{display:block;padding:.9rem 0;font-size:1.1rem;border-bottom:1px solid var(--line)}.about,.proof,.sim{grid-template-columns:1fr}.stage{background-attachment:scroll}section{padding:4.2rem 0}.hero{padding-top:7rem}}
+@media(max-width:560px){.rt .btn{display:none}.wrap{width:min(1180px,100% - 2rem)}.gal{column-gap:.6rem}.gal figure{margin-bottom:.6rem;border-radius:12px}.hero .btn,.cta .btn{width:100%;justify-content:center}.tabs button{padding:.6rem 1rem}.lb .pv,.lb .nx{top:auto;bottom:1rem}.lb .ct{bottom:1.6rem}.lb img{max-height:78vh}.chip{font-size:.8rem}}
+@media(min-width:1500px){:root{--capa:url(img/capa-4k.jpg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header id="hd"><div class="wrap"><nav>
+<a class="logo" href="#top">Robezskill Mbulumbumba</a>
+<ul><li><a href="#sobre">Sobre</a></li><li><a href="#palco">Palco</a></li><li><a href="#voz">Voz</a></li><li><a href="#orcamento">Orçamento</a></li><li><a href="#prova">Percurso</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#concerto">Concerto</a></li></ul>
+<div class="rt"><a class="btn main" href="#orcamento">Pedir orçamento</a><button class="menu" id="mn" aria-label="Abrir menu" aria-expanded="false">☰</button></div></nav></div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+<h1><span><i>Robezskill</i></span><span><i>Mbulumbumba</i></span></h1>
+<p class="lead">Voz e espetáculo angolano de raiz, com linguagem contemporânea.</p>
+<div class="row"><a class="btn main" href="#orcamento">Pedir orçamento</a><a class="btn" href="#concerto">Ver o concerto</a></div>
+<div class="chips"><span class="chip">Melhor Intérprete Geral · Festival da Canção de Luanda 2025</span><span class="chip">Mais de 15 anos de palco</span><span class="chip">Palácio de Ferro, 2026</span></div>
+</div></section>
+
+<div class="marq" aria-hidden="true"><div><span>Jazz</span><span>Blues</span><span>Hip-hop</span><span>Bossa nova</span><span>Kilapanga</span><span>Jazz</span><span>Blues</span><span>Hip-hop</span><span>Bossa nova</span><span>Kilapanga</span><span>Jazz</span><span>Blues</span><span>Hip-hop</span><span>Bossa nova</span><span>Kilapanga</span><span>Jazz</span><span>Blues</span><span>Hip-hop</span><span>Bossa nova</span><span>Kilapanga</span></div></div>
+
+<section id="sobre"><div class="wrap about">
+<div class="frame" id="tilt"><img class="zoom" src="img/retrato-2000.jpg" data-full="img/retrato-4k.jpg" alt="Robezskill Mbulumbumba a cantar e a tocar viola, com pintura facial"></div>
+<div><h2>Uma voz que leva Angola ao palco e ao microfone.</h2>
+<p>Noel Eugénio, conhecido como Robezskill Mbulumbumba, é músico, compositor e produtor de Benguela, a viver em Luanda, e membro da SADIA.</p>
+<p>Junta jazz, blues, hip-hop, bossa nova e kilapanga, com raízes na cultura angolana e africana e uma mensagem de consciência social e ambiental. A voz grave e a presença em cena levam emoção e identidade a eventos, marcas e histórias.</p></div>
+</div></section>
+
+<section id="palco" class="stage"><div class="wrap">
+<h2>Palco</h2><p>Do formato intimista ao espetáculo completo com banda. Para produtores, festivais, instituições, empresas, casamentos e aniversários de alto nível.</p>
+<div class="cards">
+<article class="card"><h3>Intimista</h3><small>Voz e guitarra · 15 a 25 minutos</small><p>Para eventos mais pequenos.</p><div class="price"><em>a partir de</em>500.000 Kz</div><a class="btn" href="#orcamento" data-pick="palco:500000:Intimista (voz e guitarra)">Orçar este formato</a></article>
+<article class="card"><h3>Atuação curta</h3><small>20 a 30 minutos</small><p>Para eventos institucionais e corporativos.</p><div class="price"><em>a partir de</em>2.000.000 Kz</div><a class="btn" href="#orcamento" data-pick="palco:2000000:Atuação curta institucional">Orçar este formato</a></article>
+<article class="card"><h3>Mbula Nsansi ao vivo</h3><small>Concerto completo com banda</small><p>O espetáculo completo, com a banda em palco.</p><div class="price"><em>a partir de</em>8.000.000 Kz</div><a class="btn" href="#orcamento" data-pick="palco:8000000:Concerto completo com banda">Orçar este formato</a></article>
+</div></div></section>
+
+<section id="voz"><div class="wrap">
+<h2>Voz</h2><p>Locução grave e expressiva para publicidade, documentários e livros. Spots e narrações entregues em 24 a 72 horas, com ficheiro de áudio limpo e uma revisão incluída.</p>
+<div class="cards">
+<article class="card"><h3>Spots de rádio e TV</h3><p>Publicidade com uma voz que se ouve e se recorda.</p><div class="price"><em>a partir de</em>800.000 Kz</div><a class="btn" href="#orcamento" data-pick="voz:spot">Orçar um spot</a></article>
+<article class="card"><h3>Narração</h3><p>Documentários e vídeos institucionais.</p><div class="price"><em>por minuto de áudio finalizado</em>600.000 Kz</div><a class="btn" href="#orcamento" data-pick="voz:narr">Orçar narração</a></article>
+<article class="card"><h3>Audiolivros</h3><p>Com edição e masterização incluídas.</p><div class="price"><em>por hora de áudio finalizado</em>1.800.000 Kz</div><a class="btn" href="#orcamento" data-pick="voz:livro">Orçar audiolivro</a></article>
+</div></div></section>
+
+<section id="orcamento"><div class="wrap">
+<h2>Calcule o seu orçamento.</h2><p>Escolha o serviço e veja o valor indicativo. Depois envie o pedido já preenchido por WhatsApp.</p>
+<div class="sim">
+<div>
+<div class="tabs" role="tablist"><button role="tab" id="tp" aria-selected="true">Palco</button><button role="tab" id="tv" aria-selected="false">Voz</button></div>
+<div id="pp" class="opts" role="radiogroup" aria-label="Formato de palco">
+<label class="opt"><input type="radio" name="p" value="500000" data-n="Intimista (voz e guitarra)" checked><b>Intimista</b><span>a partir de 500.000 Kz</span></label>
+<label class="opt"><input type="radio" name="p" value="2000000" data-n="Atuação curta institucional"><b>Atuação curta</b><span>a partir de 2.000.000 Kz</span></label>
+<label class="opt"><input type="radio" name="p" value="8000000" data-n="Concerto completo com banda"><b>Concerto com banda</b><span>a partir de 8.000.000 Kz</span></label></div>
+<div id="pv" hidden>
+<div class="opts" role="radiogroup" aria-label="Serviço de voz">
+<label class="opt"><input type="radio" name="v" value="spot" checked><b>Spot de rádio ou TV</b><span>a partir de 800.000 Kz</span></label>
+<label class="opt"><input type="radio" name="v" value="narr"><b>Narração</b><span>600.000 Kz por minuto</span></label>
+<label class="opt"><input type="radio" name="v" value="livro"><b>Audiolivro</b><span>1.800.000 Kz por hora</span></label></div>
+<div class="ctl" id="cn" hidden><label for="rn">Minutos de áudio finalizado <b id="vn">3</b></label><input id="rn" type="range" min="1" max="30" value="3"></div>
+<div class="ctl" id="cl" hidden><label for="rl">Horas de áudio finalizado <b id="vl">3</b></label><input id="rl" type="range" min="1" max="12" value="3">
+<label class="opt"><input type="checkbox" id="x1"><b>Várias vozes ou personagens</b><span>+ 20%</span></label>
+<label class="opt"><input type="checkbox" id="x2"><b>Urgência (menos de 7 dias)</b><span>+ 25%</span></label></div>
+</div></div>
+<div class="out" aria-live="polite"><small id="ol">Valor indicativo</small><div class="tot" id="ot">500.000 Kz</div><small id="on"></small><a class="btn main" id="wa" target="_blank" rel="noopener" href="#">Enviar pedido por WhatsApp</a><small>O orçamento final depende do local, da data, da deslocação e da duração.</small></div>
+</div></div></section>
+
+<section id="prova"><div class="wrap proof">
+<div class="frame"><img class="zoom" src="img/premio-2000.jpg" data-full="img/premio-2000.jpg" alt="Entrega do prémio Melhor Intérprete Geral no Festival da Canção de Luanda 2025"></div>
+<div><h2>Reconhecido pelo público, pela crítica e pela imprensa.</h2>
+<p>Melhor Intérprete Geral no Festival da Canção de Luanda, a 19 de setembro de 2025. Presença no Jornal de Angola e no O País, e concerto no Palácio de Ferro com parceiros institucionais.</p></div>
+</div>
+<div class="wrap"><h3 style="margin-top:3rem">Percurso artístico desde 2010</h3>
+<ul class="tl" tabindex="0" aria-label="Linha do tempo do percurso artístico">
+<li><b>2010</b><span>Mixtape Ruas, Becos e Labirintos</span></li><li><b>2014</b><span>Álbum A Profecia</span></li><li><b>2015</b><span>EP 3 Idiotas</span></li><li><b>2016</b><span>Mixtape Fantasma do Underground</span></li><li><b>2017</b><span>EP De Pirraça</span></li><li><b>2018</b><span>Single e videoclipe Mariana, com Lussaty</span></li><li><b>2020</b><span>EP A Biruta</span></li><li><b>2021</b><span>Documentário e concerto A Viagem do Eclético</span></li><li><b>2022</b><span>Performance Mbulumbumba, com Hugor Paixão</span></li><li><b>2023</b><span>Performance Takiavassoura e single Tchianda Yetu</span></li><li><b>2024</b><span>EP 4 Íntimo</span></li><li><b>2026</b><span>Mbula Nsansi com banda ao vivo</span></li></ul></div></section>
+
+<section id="galeria"><div class="wrap"><h2>Em cena e em estúdio.</h2><p>Concertos, performances e retratos. Toque numa fotografia para a ver em alta resolução.</p>
+<div class="gl" role="group" aria-label="Filtrar fotografias"><button aria-pressed="true" data-f="all">Todas</button><button aria-pressed="false" data-f="palco">Palco</button><button aria-pressed="false" data-f="retrato">Retratos</button></div>
+<div class="gal" id="gal"><figure data-c="palco"><img class="zoom" src="img/g10.jpg" data-full="img/g10-4k.jpg" width="1200" height="800" alt="Em movimento no palco, com percussão e artes plásticas ao fundo" loading="lazy"></figure><figure data-c="retrato"><img class="zoom" src="img/g06.jpg" data-full="img/g06-4k.jpg" width="694" height="1040" alt="Retrato com camisa estampada e fundo vermelho" loading="lazy"></figure><figure data-c="palco"><img class="zoom" src="img/g01.jpg" data-full="img/g01-4k.jpg" width="411" height="590" alt="A dançar em palco sob luz dourada" loading="lazy"></figure><figure data-c="retrato"><img class="zoom" src="img/g02.jpg" data-full="img/g02-4k.jpg" width="1200" height="800" alt="A cantar com camisa verde-água" loading="lazy"></figure><figure data-c="retrato"><img class="zoom" src="img/g07.jpg" data-full="img/g07-4k.jpg" width="694" height="1040" alt="Retrato a preto e branco" loading="lazy"></figure><figure data-c="palco"><img class="zoom" src="img/g04.jpg" data-full="img/g04-4k.jpg" width="800" height="1200" alt="Atuação à noite com pintura facial" loading="lazy"></figure><figure data-c="retrato"><img class="zoom" src="img/g05.jpg" data-full="img/g05-4k.jpg" width="1200" height="1073" alt="Retrato abraçado à viola" loading="lazy"></figure><figure data-c="palco"><img class="zoom" src="img/g03.jpg" data-full="img/g03-4k.jpg" width="413" height="590" alt="Em palco, de pé, com a viola ao fundo" loading="lazy"></figure><figure data-c="retrato"><img class="zoom" src="img/g08.jpg" data-full="img/g08-4k.jpg" width="694" height="1040" alt="Retrato de perfil com fundo vermelho" loading="lazy"></figure><figure data-c="palco"><img class="zoom" src="img/g09.jpg" data-full="img/g09-4k.jpg" width="393" height="590" alt="A tocar viola sentado em palco" loading="lazy"></figure></div></div></section>
+
+<section id="concerto"><div class="wrap">
+<h2>Veja o concerto Mbula Nsansi.</h2><p>Palácio de Ferro, 29 de maio de 2026. O concerto completo com banda, para ver antes de contratar.</p>
+<div class="vid" id="vid" style="margin-top:2rem"><button id="play" aria-label="Reproduzir o concerto"><i>▶</i></button></div>
+<div class="links">
+<a class="btn" href="https://youtube.com/playlist?list=PLJG8ckdAjA1IA3NmrKB0ac2xZmtldOy7I" target="_blank" rel="noopener">Abrir no YouTube</a>
+<a class="btn" href="https://youtube.com/@robezskill3654" target="_blank" rel="noopener">Canal de YouTube</a>
+<a class="btn" href="https://www.instagram.com/robezskill" target="_blank" rel="noopener">Instagram</a>
+<a class="btn" href="https://www.tiktok.com/@robezskill" target="_blank" rel="noopener">TikTok</a>
+<a class="btn" href="https://www.facebook.com/share/1AJev6kq6U/" target="_blank" rel="noopener">Facebook</a></div>
+<div class="vl">
+<a href="https://youtu.be/taMiJ8ZQ9yE" target="_blank" rel="noopener">Tchianda Yetu<small>Single, 2023</small></a>
+<a href="https://youtu.be/8uBbDu0MQmo" target="_blank" rel="noopener">Mbulumbumba<small>Performance, 2022</small></a>
+<a href="https://youtu.be/6xCOPX-pFck" target="_blank" rel="noopener">Mariana<small>Videoclipe, 2018</small></a>
+<a href="https://youtu.be/5BRoFVP8w6I" target="_blank" rel="noopener">4 Íntimo<small>EP, 2024</small></a></div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+<h2>Vamos criar juntos.</h2><p>Disponível para concertos, colaborações artísticas, projetos culturais, publicidade e narração. Resposta em 24 horas.</p>
+<div class="row"><a class="btn main" href="https://wa.me/244939100470" target="_blank" rel="noopener">WhatsApp +244 939 100 470</a><a class="btn" href="mailto:noeleugenio00@gmail.com">noeleugenio00@gmail.com</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">© Robezskill Mbulumbumba · Luanda, Angola</div></footer>
+<div class="lb" id="lb" role="dialog" aria-label="Fotografia ampliada"><img alt=""><button class="cl" aria-label="Fechar">✕</button><button class="pv" aria-label="Anterior">‹</button><button class="nx" aria-label="Seguinte">›</button><div class="ct"></div></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const fmt=n=>Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' Kz';
+addEventListener('scroll',()=>$('#hd').classList.toggle('on',scrollY>30),{passive:true});
+const S={tab:'p'};
+function tab(t){S.tab=t;$('#tp').setAttribute('aria-selected',t=='p');$('#tv').setAttribute('aria-selected',t=='v');$('#pp').hidden=t!='p';$('#pv').hidden=t!='v';calc()}
+$('#tp').onclick=()=>tab('p');$('#tv').onclick=()=>tab('v');
+function calc(){let v,n,l='Valor indicativo',note='';
+if(S.tab=='p'){const r=$('input[name=p]:checked');v=+r.value;n=r.dataset.n;l='A partir de'}
+else{const k=$('input[name=v]:checked').value;$('#cn').hidden=k!='narr';$('#cl').hidden=k!='livro';
+if(k=='spot'){v=800000;n='Spot de rádio ou TV';l='A partir de'}
+else if(k=='narr'){const m=+$('#rn').value;$('#vn').textContent=m;v=600000*m;n='Narração de '+m+' min de áudio finalizado'}
+else{const h=+$('#rl').value;$('#vl').textContent=h;const d=h>=8?.15:h>=5?.10:0;v=1800000*h*(1-d)*(1+($('#x1').checked?.2:0)+($('#x2').checked?.25:0));n='Audiolivro de '+h+' h de áudio finalizado';note=(d?'Inclui desconto de '+d*100+'%. ':'')+'Edição e masterização incluídas.';if($('#x1').checked)n+=', várias vozes';if($('#x2').checked)n+=', urgente'}}
+$('#ol').textContent=l;$('#on').textContent=n+(note?'. '+note:'');
+const t=$('#ot'),from=+t.dataset.v||0,to=v,t0=performance.now();t.dataset.v=to;
+(function f(now){const p=Math.min(1,(now-t0)/450);t.textContent=fmt(from+(to-from)*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0);
+$('#wa').href='https://wa.me/244939100470?text='+encodeURIComponent('Olá Robezskill, gostaria de um orçamento: '+n+' ('+l.toLowerCase()+' '+fmt(v)+'). Pode dar-me mais detalhes?')}
+$$('input,#rn,#rl').forEach(e=>e.addEventListener('input',calc));
+$$('[data-pick]').forEach(a=>a.addEventListener('click',()=>{const[t,x,y]=a.dataset.pick.split(':');
+if(t=='palco'){tab('p');$$('input[name=p]').forEach(r=>r.checked=r.value==x)}else{tab('v');$$('input[name=v]').forEach(r=>r.checked=r.value==x)}calc()}));
+calc();
+$('#play').onclick=()=>{$('#vid').innerHTML='<iframe src="https://www.youtube.com/embed/videoseries?list=PLJG8ckdAjA1IA3NmrKB0ac2xZmtldOy7I&autoplay=1" allow="autoplay; encrypted-media; fullscreen" allowfullscreen title="Concerto Mbula Nsansi"></iframe>'};
+const f=$('#tilt');if(f&&matchMedia('(hover:hover)').matches){f.addEventListener('mousemove',e=>{const r=f.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;f.style.transform='perspective(900px) rotateY('+x*8+'deg) rotateX('+-y*8+'deg)'});f.addEventListener('mouseleave',()=>f.style.transform='')}
+const lb=$('#lb'),li=$('#lb img');let cur=0,L=[];
+const vis=()=>$$('[data-full]').filter(e=>!e.closest('[hidden]'));
+function show(i){L=vis();cur=(i+L.length)%L.length;const e=L[cur];li.src=e.dataset.full;li.alt=e.alt;$('.ct').textContent=(cur+1)+' / '+L.length+'  ·  '+e.alt;lb.classList.add('on');document.body.style.overflow='hidden'}
+function hide(){lb.classList.remove('on');document.body.style.overflow=''}
+document.addEventListener('click',e=>{const z=e.target.closest('[data-full]');if(z){L=vis();show(L.indexOf(z))}});
+$('.pv').onclick=e=>{e.stopPropagation();show(cur-1)};$('.nx').onclick=e=>{e.stopPropagation();show(cur+1)};$('.cl').onclick=hide;lb.onclick=e=>{if(e.target==lb||e.target==li)hide()};
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key=='Escape')hide();if(e.key=='ArrowLeft')show(cur-1);if(e.key=='ArrowRight')show(cur+1)});
+let tx=0;lb.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)show(cur+(d<0?1:-1))});
+$$('.gl button').forEach(b=>b.onclick=()=>{$$('.gl button').forEach(x=>x.setAttribute('aria-pressed',x==b));$$('#gal figure').forEach(f=>f.hidden=b.dataset.f!='all'&&f.dataset.c!=b.dataset.f)});
+const mn=$('#mn'),nv=$('nav');mn.onclick=()=>{const o=nv.classList.toggle('open');mn.setAttribute('aria-expanded',o);mn.textContent=o?'✕':'☰'};
+$$('nav ul a').forEach(a=>a.onclick=()=>{nv.classList.remove('open');mn.textContent='☰'});
+</script>
+</body>
+</html>
